@@ -1,7 +1,7 @@
 
-# 🧠 Natural Language-to-SQL Copilot
+# 🧠 Conversational SQL Assistant
 
-Natural Language-to-SQL Copilot helps users convert natural language questions into SQL queries, execute them on real databases, and interpret the results. It removes SQL as a barrier to insights using AI-driven query generation and analysis.
+Conversational SQL Assistant Copilot helps users convert natural language questions into SQL queries, execute them on real databases, and interpret the results. It removes SQL as a barrier to insights using AI-driven query generation and analysis.
 
 
 ## 📸 Demo Screenshots
